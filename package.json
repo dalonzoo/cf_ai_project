@@ -1,0 +1,27 @@
+{
+  "name": "cf_ai_project",
+  "version": "1.0.0",
+  "description": "AI-powered Task Assistant using Cloudflare Workers AI, Workflows, and Durable Objects",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "pages:dev": "wrangler pages dev public --compatibility-date=2024-01-01",
+    "pages:deploy": "wrangler pages deploy public"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "llama",
+    "durable-objects",
+    "workflows"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241011.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^3.100.0"
+  }
+}
